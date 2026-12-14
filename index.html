@@ -667,7 +667,7 @@ try{localStorage.setItem('lang',l)}catch(e){}
 }
 btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.lang);setTimeout(function(){dispatchEvent(new Event('resize'))},50)})});
 var saved;try{saved=localStorage.getItem('lang')}catch(e){}
-if(!saved&&(navigator.language||'').toLowerCase().indexOf('pt')===0)saved='pt';
+if(!saved)saved='pt';
 if(saved==='pt')set('pt');
 })();
 
